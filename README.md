@@ -24,7 +24,7 @@
 | 6 | Buck | 12 V→5 V/1 A、500 kHz、负载阶跃 | 设计值 + 波形 | 2 h |
 | 7 | PR + 口述 | rebase、PR、5 分钟讲、现场改参 | merged PR + 口述通过 | 1 h |
 
-详细步骤见 [PLAN.md](PLAN.md)，每天的任务和电路规格见 day1/ ... day7/ 下的 README。
+七天总览见 [PLAN.md](PLAN.md)；每天的任务、交付和验收见 day1/ ... day7/ 下的 README。
 
 ## Git 要求
 
@@ -32,7 +32,8 @@
 - 文件夹：students/<name>/
 - 每天 commit；PR 前 rebase；PR 合并到 main
 - 不要改 dayX/、README.md、GIT.md、别人的文件夹
-- 详细步骤和合并后的目录见 [GIT.md](GIT.md)。
+- 卡住开 Issue，写清目标、已尝试、期望/实际；Issue 不是要答案。规则见 [GIT.md](GIT.md)。
+- 分支、文件夹、PR 合并的详细规则见 [GIT.md](GIT.md)。
 
 ## 仓库结构
 
