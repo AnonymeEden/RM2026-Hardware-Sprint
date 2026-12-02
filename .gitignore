@@ -1,0 +1,20 @@
+# LTspice generated
+*.raw
+*.log
+*.fft
+*.op
+*.db
+*.tmp
+*.bak
+*.plt
+*.sav
+*.st
+*.mout
+*.net
+
+# OS
+.DS_Store
+Thumbs.db
+
+# local scratch
+students/**/tmp/
