@@ -1,56 +1,54 @@
 # Day 1：Git + LTspice 跑通
 
-时间：1.5 h（Git 30 min + LTspice 1 h）
-目标：分支能推；LTspice 能打开、Run、改值。不要求懂原理。
+时间：1.5 h（Git 30 min + LTspice 60 min）
+目标：分支能推；LTspice 能打开、Run、改值、读波形。今天不要求懂原理，只要求工具用熟。
 
-## 电路文件
+## 题目
 
-- demo_r.asc：24 V DC，R1=100 kΩ，R2=10 kΩ，.op；改 R2→4.7 kΩ
-- demo_rc.asc：PULSE(0 5 0 1n 1n 5m 10m)，R=10 kΩ，C=100 nF，.tran 0 50m；改 C→1 µF
-- demo_rl.asc：PULSE(0 5 0 1n 1n 1m 2m)，R=100 Ω，L=1 mH，.tran 0 200u；改 L→470 µH
+跑通下面三个演示，每个都改一次参数，记录改前/改后的差异。
 
-## 开课前 30 分钟：Git
+| 文件 | 电路 | 要改的参数 | 要观察 |
+|---|---|---|---|
+| demo_r.asc | 24 V DC，R1=100 kΩ，R2=10 kΩ，out 在中间，.op | R2：10 kΩ → 4.7 kΩ | out 的直流电压 |
+| demo_rc.asc | PULSE(0 5 0 1n 1n 5m 10m)，R=10 kΩ，C=100 nF，.tran 0 50m | C：100 nF → 1 µF | out 的充电波形、5 ms 时到了多少 |
+| demo_rl.asc | PULSE(0 5 0 1n 1n 1m 2m)，R=100 Ω，L=1 mH，.tran 0 200u | L：1 mH → 470 µH | I(L1) 的上升斜率、稳态电流 |
 
-    git clone <仓库地址>
-    cd RM2026-Hardware-Sprint
-    git config user.name "你的名字"
-    git config user.email "你的邮箱"
-    git checkout -b stu/<拼音或英文名>
-    cp -r students/_template students/<name>
-    # 编辑 students/<name>/README.md
-    git add students/<name>/README.md
-    git commit -m "day0: create my folder"
-    git push -u origin stu/<name>
+## 要回答的问题
 
-只改 students/<name>/；分支和文件夹的规则见 GIT.md。
-
-## 步骤
-
-1. 从 ADI 官网下载 LTspice（Windows），默认安装；不需要账号。
-2. 打开本目录的 demo_r.asc，点 Run；Add Trace V(out)；截图。
-3. 打开 demo_rc.asc，Run；看 V(out)；把 C1 改成 1 µF；再 Run；截图。
-4. 打开 demo_rl.asc，Run；看 I(L1)；把 L1 改成 470 µH；再 Run；截图。
-5. 把三个 .asc 复制到 students/<name>/day1/，连同截图和 notes.md 一起 commit。
+- 每个演示改值前后，你观察的那个量分别是多少？变大了还是变小了？
+- 三个演示里，哪个量“不能突变”？用你截到的波形说明。
+- demo_r 是 .op，不是 .tran。你用什么办法读到 out 的直流值？把这个办法写进 notes。
+- 你的截图能证明你跑的是哪个参数？如果看不出，重截。
 
 ## 交付
 
-- day1_r.png、day1_rc.png、day1_rl.png
-- 一句话：哪个波形变了，怎么变。
+- students/<name>/day1/ 下三个改过参数的 .asc 副本。
+- 三张波形/读数截图：day1_r.png、day1_rc.png、day1_rl.png。
+- notes.md，至少包含下面的表，数字必须来自你自己的仿真。
 
-## 自检
+| 演示 | 改前 | 改后 | 你观察到的变化 | 一句解释 |
+|---|---|---|---|---|
+| demo_r |  |  |  |  |
+| demo_rc |  |  |  |  |
+| demo_rl |  |  |  |  |
 
-- [ ] 三个文件都能 Run，没有报错
-- [ ] 会 Add Trace
-- [ ] 会改元件值并重新 Run
-- [ ] 截图只截波形窗口，不是整屏
+- 一次 commit，message 例如 day1: run three demos。
 
-## 常见坑
+## 验收
 
-- 没放 .tran/.op：波形窗口是空的。
-- 节点名不是 out：Add Trace 找不到；看电路里的标签。
-- 改了值没按 Run：波形没变。
-- 把 .raw 提交了：.gitignore 已忽略，不用管。
+- 三个 .asc 都能 Run，没有报错。
+- 三张截图里，横轴、纵轴、波形名都看得清；demo_r 的截图能看出 out 的读数。
+- notes.md 里有改前/改后两组数字，不是只写“变了”。
+- 分支是 stu/<name>，只改了 students/<name>/。
+
+## 注意
+
+- 不要改 day1/ 里的题目文件；复制到 students/<name>/day1/ 再改。
+- 不要直接改 students/_template/；复制成 students/<name>/。
+- 截图只截波形窗口或电路+读数，不要截整个桌面。
+- .raw 不用提交，.gitignore 已忽略。
+- 卡住超过 30 分钟，按 GIT.md 开 Issue，写清“想做什么、试了什么、期望/实际、报错原文”。
 
 ## 对应标准
 
-完成标准 1 的入口；今天不要求解释。
+完成标准 1 的入口；今天只要求跑通和记录，不要求解释原理。
