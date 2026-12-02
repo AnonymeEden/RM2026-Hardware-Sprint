@@ -13,15 +13,16 @@
 
     git clone <仓库地址>
     cd RM2026-Hardware-Sprint
-    git checkout -b stu/<拼音或英文名>
     git config user.name "你的名字"
     git config user.email "你的邮箱"
-
-改一下 students/_template/README.md 里的名字，然后：
-
-    git add students/_template/README.md
-    git commit -m "day0: add my name"
+    git checkout -b stu/<拼音或英文名>
+    cp -r students/_template students/<name>
+    # 编辑 students/<name>/README.md
+    git add students/<name>/README.md
+    git commit -m "day0: create my folder"
     git push -u origin stu/<name>
+
+只改 students/<name>/；分支和文件夹的规则见 GIT.md。
 
 ## 步骤
 
