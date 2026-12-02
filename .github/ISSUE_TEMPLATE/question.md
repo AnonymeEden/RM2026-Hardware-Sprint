@@ -1,10 +1,12 @@
 ---
-name: 卡住了
-about: 按模板提问，附截图和已尝试
+name: 问题 / 卡住
+about: 按模板提问，附现象和已尝试；Issue 不是交作业
 title: "[DayX] "
 labels: question
 assignees: ''
 ---
+
+> Issue 用于卡住时提问，不是交作业；作业走 PR。不要直接要答案。
 
 ## 目标
 
@@ -28,6 +30,10 @@ assignees: ''
 ## 相关文件 / commit
 
 文件名、commit hash、分支。
+
+## 需要什么帮助
+
+- 是思路、报错定位，还是参数确认？
 
 ## 期望的波形或结果
 
