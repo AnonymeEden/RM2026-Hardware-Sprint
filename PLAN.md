@@ -18,4 +18,4 @@
 - 只有 5 天：Day1 装+跑+R/C，Day2 L+滤波，Day3 LDO，Day4 Buck，Day5 PR/口述。
 - 卡住超过 30 分钟：开 Issue，不要耗到凌晨。
 
-完成标准见 [README.md](README.md)。
+完成标准见 [README.md](README.md)，Git 规则见 [GIT.md](GIT.md)。
