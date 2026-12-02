@@ -1,3 +1,9 @@
+## 分支与文件夹
+
+- 分支：stu/<name>
+- 合并后位置：students/<name>/
+- [ ] 只改了自己的文件夹，没有改 dayX/、README.md、GIT.md、别人的文件夹
+
 ## 完成到哪一天
 
 Day X；哪些任务跑通了。
@@ -27,8 +33,9 @@ Day X；哪些任务跑通了。
 ## Checklist
 
 - [ ] 分支 stu/<name>
+- [ ] 只改 students/<name>/
 - [ ] PR 前 git rebase origin/main
-- [ ] 没有改 dayX/ 里的教官文件
+- [ ] 没有 .raw/.log
 - [ ] 截图在 students/<name>/
 - [ ] 有过程 commit
-- [ ] 完成标准四条自查
+- [ ] 没有自己 merge
