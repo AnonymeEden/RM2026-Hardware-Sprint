@@ -66,7 +66,8 @@ commit message 用英文短句，例如：
 - base：main
 - compare：stu/<name>
 - 标题：[Day7] <name> - hardware sprint
-- 描述按 .github/pull_request_template.md 填：完成到哪一天、截图、计算 vs 仿真、改了哪些参数、300 字复盘。
+- 描述按 .github/pull_request_template.md 填：完成到哪一天、改了哪些参数、还不确定什么。
+- PR 描述不需要截图或长篇复盘；截图留在 students/<name>/ 里即可。
 - 不要自己点 Merge；由验收人合并。
 - 合并后，main 的 students/<name>/ 里就是你的文件。
 
@@ -122,5 +123,5 @@ Git 合并的是提交，不是把分支当成一个文件塞进去。分支本�
 - [ ] 每天有 commit
 - [ ] PR 前 rebase origin/main
 - [ ] 没有 .raw/.log
-- [ ] PR 里有截图和 300 字复盘
+- [ ] PR 描述写清完成到哪一天
 - [ ] 没有自己 merge
