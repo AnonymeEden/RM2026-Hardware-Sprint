@@ -9,9 +9,8 @@
 | 1 | 三个核心任务跑通 | Day 4 滤波、Day 5 LDO、Day 6 Buck：输出正确、纹波达标、参数有计算过程 |
 | 2 | PR 合规 | 个人分支、过程 commit、PR 前 rebase、无冲突覆盖、.asc 与波形齐全 |
 | 3 | 5 分钟口述 | 为什么这个电容、负载瞬态怎么看、Vin 12→24 V 改哪里 |
-| 4 | 实物测量（选做） | 有实验室就做；没有就跳过，不影响完成 |
 
-前三条必须同时满足；第 4 条选做。只交 PR 不算。
+三条必须同时满足。只交 PR 不算。
 
 ## 七天计划
 
@@ -27,10 +26,19 @@
 
 详细步骤见 [PLAN.md](PLAN.md)，每天的任务和电路规格见 day1/ ... day7/ 下的 README。
 
+## Git 要求
+
+- 分支：stu/<name>
+- 文件夹：students/<name>/
+- 每天 commit；PR 前 rebase；PR 合并到 main
+- 不要改 dayX/、README.md、GIT.md、别人的文件夹
+- 详细步骤和合并后的目录见 [GIT.md](GIT.md)。
+
 ## 仓库结构
 
     .
     ├─ README.md
+    ├─ GIT.md               # 分支 / 文件夹 / PR 规则
     ├─ PLAN.md              # 七天索引
     ├─ day1/ ... day7/      # 每天的任务与电路
     │  ├─ README.md
@@ -45,6 +53,7 @@
     git clone <仓库地址>
     cd RM2026-Hardware-Sprint
     git checkout -b stu/<拼音或英文名>
+    cp -r students/_template students/<name>
 
 打开 day1/ 里的 .asc，按 Run。不要改 dayX/ 里的题目文件：复制到 students/<name>/dayX/ 再改。
 
@@ -67,9 +76,8 @@
 - 伸手要完整答案，而不是按 Issue 模板提问。
 - 违反实验室安全（带电插拔、短路上电、不用限流）。
 
-违反前三条 = 本次不通过；安全红线 = 立即停止实操，单独处理。
+违反前三条红线 = 本次不通过；安全红线 = 立即停止实操，单独处理。
 
 ## 验收
 
-- 前三条完成标准。
-- 第 6 天实物 checkpoint 选做：day6/checkpoint.md。
+- 三条完成标准。
